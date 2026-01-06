@@ -61,11 +61,13 @@
         git branch -d (nome) - Para apagar uma branch quando o novo material ja foi mesclado
         git branch -D (nome) - Para apagar mesmo quando o material não foi mesclado 
         git merge (nome da branch) - Para mesclar o conteudo criado na branch secundaria com a principal nos ficamos na branch destino e usamos a tag citada
+        git checkout -b (nome) - já cria e muda a branch
+
 
     Resolução de confitos - Quando alteramos a mesma coisa ou a mesma linha no mesmo arquivo em branch diferentes então há conflito e neste caso podemos alterar manualmente no arquivo ou usando ferramenta "git" da IDE
 
 
-    gitHub - 
+    gitHub - é uma plataforma na nuvem para hospedar projeto usando o sistema de controle de versao do git permitindo armazenar,compatilhar e colocaboram em codigo
 
 
     git push (endeço) (branch) - Para enviar um commit para o gitHub
@@ -82,6 +84,17 @@
 
     git pull origin main - Para puxar as atualizações do repositorio remoto para o nosso repositorio local
 
+    Pull request - é como fazer um pedido para a implementação ser adicionada no branch main 
+
+
+    fork - Nos fazemos uma copia do projeto no nosso gitHub porem fica com o link com o dono do usuario 
+
+            como contribuir em projeto open source 
+
+                -fork 
+                -git clone 
+                -alteração
+                - pull request (pelo propio github) 
 
 
     Extras 
