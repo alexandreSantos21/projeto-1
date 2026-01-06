@@ -65,6 +65,23 @@
     Resolução de confitos - Quando alteramos a mesma coisa ou a mesma linha no mesmo arquivo em branch diferentes então há conflito e neste caso podemos alterar manualmente no arquivo ou usando ferramenta "git" da IDE
 
 
+    gitHub - 
+
+
+    git push (endeço) (branch) - Para enviar um commit para o gitHub
+
+    git remote add (nome = origin) (endereço) - para "apelidar" o nosso endereço
+
+        após darmos um nome a nossa pagina : git push origin main
+
+
+    
+    Read Me - É um arquivo de documentação para fazermos um introdução,auxialiar e dar informações sobre o nosso projeto
+
+    git clone (endereço) - Para clonar uma pasta no repositorio remoto para o nosso repositorio local
+
+    git pull origin main - Para puxar as atualizações do repositorio remoto para o nosso repositorio local
+
 
 
     Extras 
